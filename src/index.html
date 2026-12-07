@@ -3,19 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portofolio</title>
-    <meta name="description" content="Portofolio de presentation" />
+    <title>Page d'accueil de mon portofolio</title>
+    <meta
+      name="description"
+      content="Portofolio de presentation:mode, beaute, portrait et lifestyle"
+    />
     <meta name="author" content="Andreia Huluta" />
     <link href="media/img/favicon.ico" rel="icon" type="image/ico" />
+    <!--Importer le font necessaire aux titres-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" type="text/css" href="media/css/style.css" />
   </head>
   <body>
-    <header>
+    <!-- Entete identique pour les 4 pages -->
+    <header class="entete">
       <!-- Logo avec lien vers ma page d’accueil -->
-      <a href="index.html"><img src="media/img/favicon.ico" alt="Logo" /></a>
+      <a class="logo" href="index.html">
+        <img src="media/img/KaroLogo.svg" alt="Logo portofolio Karolina" />
+      </a>
 
-      <nav>
+      <nav class="navigation_entete">
         <ul>
-          <li><a href="index.html">ACCUEIL</a></li>
+          <li><a class="actuel" href="index.html">ACCUEIL</a></li>
           <li><a href="portofolio.html">PORTOFOLIO</a></li>
           <li><a href="contact.html">CONTACT</a></li>
         </ul>
@@ -23,14 +38,15 @@
     </header>
     <main>
       <section class="banniere">
+          <img class="image-banniere" src="media/img/18horis.jpg" alt="Karolina photo de présentation">
         <h1>Portofolio</h1>
         <div>
-          <div>Mode</div>
-          <div>Beauté</div>
-          <div>Lifestyle</div>
-
-          <div id="Decouvrir">Decouvrir</div>
+          <span>Mode</span>
+          <span>Beauté</span>
+          <span>Lifestyle</span>
         </div>
+
+        <a class="bouton" href="portofolio.html">Découvrir</a>
       </section>
       <section>
         <h2>Apercu</h2>
@@ -43,11 +59,11 @@
         </div>
         <div class presentation>
           <div>
-            <img src="media/img/5.jpg" alt="Mode" />
+            <img src="media/img/27.jpg"  alt="Mode" />
             <p>Mode</p>
           </div>
           <div>
-            <img src="media/img/27.jpg" alt="Beauté" />
+            <img src="media/img/5.jpg" alt="Beauté" />
             <p>Beauté</p>
           </div>
           <div>
@@ -65,37 +81,41 @@
         <div>Me contacter</div>
       </section>
     </main>
-    <footer>
-      <div>
-        <!-- Logo avec lien vers ma page d’accueil -->
-        <a href="index.html"
-          ><img src="media/img/favicon-32x32.png" alt="Logo"
-        /></a>
-      </div>
-      <div>
-        <ul>
-          <li>ACCUEIL</li>
-          <li>PORTFOLIO</li>
-          <li>CONTACT</li>
-          <li>AUTEUR</li>
-        </ul>
-      </div>
 
-      <!-- Logos avec liens vers les reseaux sociaux -->
-      <div class reseaux>
-        <a href="https://www.instagram.com"
-          ><img src="media/img/instagram1.png" alt="Lien Instagram"
-        /></a>
-        <a href="https://www.facebook.com"
-          ><img src="media/img/facebook-logo.webp" alt="Lien Facebook"
-        /></a>
-        <a href="https://www.youtube.com"
-          ><img
-            src="media/img/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.webp"
-            alt="Lien Youtube"
-        /></a>
+    <!--Pied de page identique sur les 4 pages-->
+    <footer class="pied_de_page">
+      <div class="contenu_pied">
+        <!-- Logo avec lien vers le haut de ma page d’accueil -->
+        <a class="logo" href="index.html">
+          <img src="media/img/KaroLogo.svg" alt="Logo portofolio Karolina" />
+        </a>
+
+        <nav class="navigation_pied">
+          <ul>
+            <li><a href="index.html">ACCUEIL</a></li>
+            <li><a href="portofolio.html">PORTFOLIO</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="auteur.html">AUTEUR</a></li>
+          </ul>
+        </nav>
+
+        <!-- Logos avec liens vers les reseaux sociaux -->
+        <div class="reseaux">
+          <a href="https://www.facebook.com" target="_blank">
+            <img src="media/img/facebook-logo.webp" alt="Lien Facebook" />
+          </a>
+          <a href="https://www.instagram.com" target="_blank">
+            <img src="media/img/insta.webp" alt="Lien Instagram" />
+          </a>          
+          <a href="https://www.youtube.com" target="_blank">
+            <img
+              src="media/img/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.webp"
+              alt="Lien Youtube"
+            />
+          </a>
+        </div>
       </div>
-      <p>Copyright © 2026 Andreia Huluta</p>
+      <p class="copyright">Copyright © 2026 Andreia Huluta</p>
     </footer>
   </body>
 </html>
