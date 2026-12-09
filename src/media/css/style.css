@@ -5,84 +5,23 @@
 *,
 *::before,
 *::after {
-	box-sizing: border-box;
+  box-sizing: border-box;
 }
 
-img {
-    display: block;
-    max-width: 100%;
-}
+/* VARIABLES CSS */
+:root {
+  /* Couleurs */
+  --beige: #d9bfa3;
+  --bordeaux: #6b2638;
+  --jaune: #f6e7a8;
+  --blanc-casse: #fffdf7;
+  --anthracit: #292526;
+  --blanc: #ffffff;
 
-a {
-    
-    text-decoration: none;
-}
-
-/* ================================
-   entet commun aux 4 pages
-   ================================ */
-.entete {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    min-height: 100px;
-    padding: 15px 6%;
-    background-color: #F6E7A8;
-}
-
-.navigation_entete ul {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    margin: 0;
-    padding: 0;
-    
-    list-style: none;
-}
-.navigation_entete li {
-    margin: 0;
-    padding: 0;
-  
-}
-
-.navigation_entete a {
-    display: block;
-    min-width: 75px;
-    padding: 5px 9px;
-    border: 1px solid #6b2638;
-    background-color: #D9BFA3;
-    color: #292526;
-    font-size: 10px;
-    font-weight: 600;
-    text-align: center;
-}
-
-.navigation_entete a:visited { color: #6b2638; }  /* Lien déjà visité */
-.navigation_entete a:hover   { color: blue; }    /* Survol */
-.navigation_entete a:active { 
-        background-color: #6B2638;
-        color: #FFFFFF;
-        border-color: #6B2638;
-}     /* Au moment du clic */
-.navigation_entete a:actuel { 
-        background-color: #6B2638;
-        color: #FFFFFF;
-        border-color: #6B2638;
-}   
-/* Taille du logo 
-.logo img {
-    width: 120px;
-    max-height: 65px;
-    object-fit: contain;
-}*/
-
-
-.logo img{
-        max-width: 100px;
-    }
-       
-
-/*.montserrat-<uniquifier> {
+  /* Polices */
+  --police-titre: "Playfair Display", Georgia, serif;
+  --police-texte: "Montserrat", Arial, sans-serif;
+  /*.montserrat-<uniquifier> {
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   font-weight: <weight>;
@@ -95,104 +34,247 @@ a {
   font-weight: <weight>;
   font-style: normal;
 }*/
-input:focus { border: 2px solid blue; } /* Champ actif */
+
+  /*Taille texte */
+  --taille-button: 0.625rem;
+  /* 10px  */
+  --taille-texte: 0.875rem;
+  /* 14px  */
+  --taille-petit: 0.75rem;
+  /* 12px  */
+  --taille-titre2: 1.375rem;
+  /* 22px  */
+  --taille-titre: 2.625rem;
+  /* 42px	*/
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ================================
+   entet commun aux 4 pages
+   ================================ */
+.entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100px;
+  padding: 15px 6%;
+  background-color: var(--jaune);
+}
+
+/* Navigation horizontale avec petits liens encadrés */
+.navigation_entete ul {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navigation_entete li {
+  margin: 0;
+  padding: 0;
+}
+
+.navigation_entete a {
+  display: block;
+  min-width: 75px;
+  padding: 5px 9px;
+  border: 1px solid var(--bordeaux);
+
+  background-color: var(--beige);
+  color: var(--anthracite);
+  font-size: var(--taille-button);
+  font-weight: 600;
+  text-align: center;
+}
+
+.navigation_entete a:visited {
+  color: var(--bordeaux);
+}
+
+/* Lien déjà visité */
+
+.navigation_entete a:hover {
+  color: blue;
+}
+
+/* Survol */
+
+/* Au moment du clic */
+.navigation_entete a:active {
+  background-color: var(--bordeaux);
+  color: var(--blanc);
+  border-color: var(--bordeaux);
+}
+
+.navigation_entete #actuel {
+  background-color: var(--bordeaux);
+  color: var(--blanc);
+  border-color: var(--anthracit);
+}
+
+/* Taille du logo */
+.logo img {
+  width: 120px;
+  max-height: 65px;
+  object-fit: contain;
+}
+
+.logo img {
+  max-width: 100px;
+}
 
 
+input:focus {
+  border: 2px solid blue;
+}
+
+/* Champ actif */
 
 /* font pour les titres*/
-h1,h2,h3 {
-
-   /* <weight>: Use a value from 400 to 900
-   <uniquifier>: Use a unique and descriptive class name */
-   font-family: "Playfair Display", serif;
-   font-optical-sizing: auto;
-   font-weight: 700 ;
-   font-style: normal;
-   color: #6b2638;
-
+h1,
+h2,
+h3 {
+  color: var(--bordeaux);
+  font-family: var(--police-titre);
+  font-optical-sizing: auto;
+  /* <weight>: Use a value from 400 to 900 */
+  font-weight: 700;
+  font-style: normal;
 }
 
-body{
-    margin: 7px;  
+body {
+  margin: 7px;
 
-    background-color: #FFFDF7;
-    /*font pour le texte*/
-    /*<weight>: Use a value from 100 to 900
+  background-color: var(--blanc-casse);
+  /*font pour le texte*/
+  /*<weight>: Use a value from 100 to 900
     <uniquifier>: Use a unique and descriptive class name */
-    color: #292526;
-    font-family: "Montserrat", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 100;
-    font-style: normal;
-    line-height: 1.7;    
-
+  color: var(--anthracit);
+  font-family: var(--police-texte);
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: var(--taille-texte);
+  font-style: normal;
+  line-height: 1.6;
 }
+
 /* ================================
    pied_de_page commun aux 4 pages
    ================================ */
 
-.pied_de_page{
-        padding: 25px 6% 15px;
-        background-color: #F6E7A8;
+.pied_de_page {
+  padding: 25px 6% 15px;
+  background-color: var(--jaune);
 }
+
 .contenu_pied {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    padding-bottom: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 25px;
 }
+
 /* Menu footer horizontal avec séparateurs verticaux */
 .navigation_pied ul {
-    display: flex;
-    align-items: center;
-    margin: 0;
-    padding: 0;
-    list-style: none;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
+
 .navigation_pied li {
-    padding: 0 12px;
-    border-right: 1px solid #292526;
+  padding: 0 12px;
+  border-right: 1px solid var(--anthracit);
 }
+
 /*sans trait verticale après le dernier bouton*/
 .navigation_pied li:last-child {
-    border-right: none;
+  border-right: none;
 }
+
 .navigation_pied a {
-    font-size: 10px;
-    font-weight: 700;
+  font-size: var(--taille-button);
+  font-weight: 700;
 }
 
-
-.navigation_pied a:visited { color: #6b2638; }  /* Lien déjà visité */
-.navigation_pied a:hover   { color: blue; }    /* Survol */
-.navigation_pied a:active { 
-        background-color: #6B2638;
-        color: #FFFFFF;
-        border-color: #6B2638;
-}     /* Au moment du clic */
-.navigation_pied a:actuel { 
-        background-color: #6B2638;
-        color: #FFFFFF;
-        border-color: #6B2638;
-}   
-
-
-.reseaux{
-    display: flex;
-    gap: 12px;
-
+.navigation_pied a:visited {
+  color: var(--bordeaux);
 }
-.reseaux img{
-    max-width: 28px;
-    display: flex; 
+
+/* Lien déjà visité */
+.navigation_pied a:hover {
+  color: blue;
 }
+
+/* Survol */
+
+/* Au moment du clic */
+.navigation_pied a:active {
+  background-color: var(--bordeaux);
+  color: var(--blanc);
+  border-color: var(--bordeaux);
+}
+
+.navigation_pied a:actuel {
+  background-color: var(--bordeaux);
+  color: var(--blanc);
+  border-color: var(--bordeaux);
+}
+
+.reseaux {
+  display: flex;
+  gap: 12px;
+}
+
+.reseaux img {
+  max-width: 28px;
+  display: flex;
+}
+
 .copyright {
-    margin: 0;
-    padding-top: 12px;
-    border-top: 1px solid #6b2638;
-    font-size: 11px;
-    font-weight: 600;
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--bordeaux);
+  font-size: var(--taille-button);
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Bloc de présentation et ses trois images */
+.presentation {
+    padding: 35px 7% 55px;
+    text-align: center;
+}
+.texte-presentation {
+    max-width: 850px;
+    margin: 25px auto 40px;
+}
+
+/* Les trois photos */
+.photos-accueil {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.photos-accueil div {
+    width: 33%;
     text-align: center;
 }
 
+.photos-accueil img {
+    width: 100%;
+    height: auto;
+}
