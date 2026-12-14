@@ -441,6 +441,7 @@ body {
 /* Formulaire et photo côte à côte */
 .contenu-contact {
   display: flex;
+  flex-direction: row-reverse;
   justify-content: center;
   align-items: center;
   gap: 50px;
@@ -629,6 +630,8 @@ body {
     height: auto;
   }
 
+  
+
   /* Pied de page */
   .contenu_pied {
     flex-direction: column;
@@ -641,10 +644,25 @@ body {
 
   /* Titres */
   h1 {
-    font-size: 2.2rem;
+    font-size: 2rem;
   }
 
   h2 {
     font-size: 1.5rem;
   }
+  .titres-contact h1 {
+    font-size: 1.9rem;
+  }
+  .titres-contact h2 {
+    font-size: 1.5rem;
+  }
+
+  /* Page contact */
+  .contenu-contact{
+    flex-direction: column;
+  }
+  .left{
+    width: 100%;
+  }
+
 }

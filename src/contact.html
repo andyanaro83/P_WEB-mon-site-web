@@ -2,28 +2,29 @@
 <html lang="fr">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Formulaire de contact</title>
-  <meta name="description" content="Contact pour collaboration" />
-  <meta name="author" content="Andreia Huluta" />
-  <link href="media/img/favicon.ico" rel="icon" type="image/ico" />
+  <meta name="description" content="Contact pour collaboration">
+  <meta name="author" content="Andreia Huluta">
+  <link href="media/img/favicon.ico" rel="icon" type="image/ico">
   <!--Importer le font necessaire aux titres-->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
-    rel="stylesheet" />
+    rel="stylesheet">
 
-  <link rel="stylesheet" type="text/css" href="media/css/style.css" />
+  <link rel="stylesheet" type="text/css" href="media/css/style.css">
 </head>
 
 <body>
+
   <!-- Entete identique pour les 4 pages -->
   <header class="entete">
     <!-- Logo avec lien vers ma page d’accueil -->
     <a class="logo" href="index.html">
-      <img src="media/img/KaroLogo.svg" alt="Logo portofolio Karolina" />
+      <img src="media/img/KaroLogo.svg" alt="Logo portofolio Karolina">
     </a>
 
     <nav class="navigation_entete">
@@ -56,15 +57,18 @@
       </p>
     </div>
     <div class="contenu-contact">
+      <div class="right">
+        <img src="media/img/23.jpg" alt="Photo de Karolina">
+      </div>
       <div class="left">
         <form class="formulaire" action="ma page de traitement" method="post">
           <!-- Permet à l'utilisateur de renseigner le nom ou enterprise -->
           <label for="nom">Nom/ Enterprise*</label>
-          <input type="text" id="nom" name="nom" required maxlength="50" />
+          <input type="text" id="nom" name="nom" required maxlength="50">
 
           <!-- Permet à l'utilisateur de renseigner un email -->
           <label for="email-id">Email*</label>
-          <input type="email" id="email-id" name="email" required maxlength="100" />
+          <input type="email" id="email-id" name="email" required maxlength="100">
 
           <!-- Permet à l'utilisateur de choisir le type de collaboration dans une liste dérulante-->
           <label for="type">Type de collaboration*</label>
@@ -79,16 +83,14 @@
             <option value="autre">Autre</option>
           </select>
           <label for="sujet">Sujet*</label>
-          <input type="text" id="sujet" name="sujet" required />
+          <input type="text" id="sujet" name="sujet" required>
 
           <label for="message">Message</label>
           <textarea rows="5" id="message" name="message"></textarea>
           <button class="bouton" type="submit">Envoyer</button>
         </form>
       </div>
-      <div class="right">
-        <img src="media/img/23.jpg" alt="Photo de Karolina" />
-      </div>
+
     </div>
   </main>
 
@@ -97,7 +99,7 @@
     <div class="contenu_pied">
       <!-- Logo avec lien vers le haut de ma page d’accueil -->
       <a class="logo" href="index.html">
-        <img src="media/img/KaroLogo.svg" alt="Logo portofolio Karolina" />
+        <img src="media/img/KaroLogo.svg" alt="Logo portofolio Karolina">
       </a>
 
       <nav class="navigation_pied">
@@ -112,14 +114,14 @@
       <!-- Logos avec liens vers les reseaux sociaux -->
       <div class="reseaux">
         <a href="https://www.facebook.com" target="_blank">
-          <img src="media/img/facebook-logo.webp" alt="Lien Facebook" />
+          <img src="media/img/facebook-logo.webp" alt="Lien Facebook">
         </a>
         <a href="https://www.instagram.com" target="_blank">
-          <img src="media/img/insta.webp" alt="Lien Instagram" />
+          <img src="media/img/insta.webp" alt="Lien Instagram">
         </a>
         <a href="https://www.youtube.com" target="_blank">
           <img src="media/img/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.webp"
-            alt="Lien Youtube" />
+            alt="Lien Youtube">
         </a>
       </div>
     </div>
