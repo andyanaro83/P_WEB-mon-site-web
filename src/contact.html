@@ -28,17 +28,19 @@
 
     <nav class="navigation_entete">
       <ul>
-        <li><a class="actuel" href="index.html">ACCUEIL</a></li>
-        <li><a href="portofolio.html">PORTOFOLIO</a></li>
+        <li><a href="index.html">ACCUEIL</a></li>
+        <li><a href="portofolio.html">GALERIE</a></li>
         <li><a id="actuel" href="contact.html">CONTACT</a></li>
       </ul>
     </nav>
   </header>
   <main>
-    <h1>Contact / Booking&Collaboration</h1>
-    <h2>
-      Et si nos univers se rencontraient ?
-    </h2>
+    <div class="titres-contact">
+      <h1>Contact / Booking&Collaboration</h1>
+      <h2>
+        Et si nos univers se rencontraient ?
+      </h2>
+    </div>
     <div class="collaboration">
       <p>
         J’aime les rencontres, les échanges et ces moments où plusieurs sensibilités se rejoignent pour donner naissance
@@ -53,38 +55,40 @@
         Karolina ♡
       </p>
     </div>
-    <div class="left">
-      <form action="ma page de traitement" method="post">
-        <!-- Permet à l'utilisateur de renseigner le nom ou enterprise -->
-        <label for="nom">Nom/ Enterprise</label>
-        <input type="text" id="nom" name="nom" required maxlength="50" />
+    <div class="contenu-contact">
+      <div class="left">
+        <form class="formulaire" action="ma page de traitement" method="post">
+          <!-- Permet à l'utilisateur de renseigner le nom ou enterprise -->
+          <label for="nom">Nom/ Enterprise*</label>
+          <input type="text" id="nom" name="nom" required maxlength="50" />
 
-        <!-- Permet à l'utilisateur de renseigner un email -->
-        <label for="email-id">Email</label>
-        <input type="email" id="email-id" name="email" required maxlength="100" />
+          <!-- Permet à l'utilisateur de renseigner un email -->
+          <label for="email-id">Email*</label>
+          <input type="email" id="email-id" name="email" required maxlength="100" />
 
-        <!-- Permet à l'utilisateur de choisir le type de collaboration dans une liste dérulante-->
-        <label for="type">Type de collaboration</label>
-        <select name="type">
-          <option value="">Choisir une option</option>
-          <option value="photo">Shooting photo</option>
-          <option value="agence">Agence</option>
-          <option value="mode">Mode / marque</option>
-          <option value="publicite">Publicité</option>
-          <option value="court-metrage">Court-métrage</option>
-          <option value="clip">Videoclip</option>
-          <option value="autre">Autre</option>
-        </select>
-        <label for="sujet">Sujet</label>
-        <input type="text" id="sujet" name="sujet" required />
+          <!-- Permet à l'utilisateur de choisir le type de collaboration dans une liste dérulante-->
+          <label for="type">Type de collaboration*</label>
+          <select id="type" name="type" required>
+            <option value="">Choisir une option</option>
+            <option value="photo">Shooting photo</option>
+            <option value="agence">Agence</option>
+            <option value="mode">Mode / marque</option>
+            <option value="publicite">Publicité</option>
+            <option value="court-metrage">Court-métrage</option>
+            <option value="clip">Videoclip</option>
+            <option value="autre">Autre</option>
+          </select>
+          <label for="sujet">Sujet*</label>
+          <input type="text" id="sujet" name="sujet" required />
 
-        <label for="message">Message</label>
-        <textarea rows="5" id="message" name="message"></textarea>
-        <button class="bouton" type="submit">Envoyer</button>
-      </form>
-    </div>
-    <div class="right">
-      <img src="media/img/23.jpg" alt="Photo de Karolina" />
+          <label for="message">Message</label>
+          <textarea rows="5" id="message" name="message"></textarea>
+          <button class="bouton" type="submit">Envoyer</button>
+        </form>
+      </div>
+      <div class="right">
+        <img src="media/img/23.jpg" alt="Photo de Karolina" />
+      </div>
     </div>
   </main>
 
@@ -99,8 +103,8 @@
       <nav class="navigation_pied">
         <ul>
           <li><a href="index.html">ACCUEIL</a></li>
-          <li><a href="portofolio.html">PORTFOLIO</a></li>
-          <li><a href="contact.html">CONTACT</a></li>
+          <li><a href="portofolio.html">GALERIE</a></li>
+          <li><a class="actuel" href="contact.html">CONTACT</a></li>
           <li><a href="auteur.html">AUTEUR</a></li>
         </ul>
       </nav>

@@ -37,15 +37,15 @@
 
   /*Taille texte */
   --taille-button: 0.625rem;
-  /* 10px  */
+
   --taille-texte: 0.875rem;
-  /* 14px  */
+  
   --taille-petit: 0.75rem;
-  /* 12px  */
-  --taille-titre2: 1.375rem;
-  /* 22px  */
-  --taille-titre: 2.625rem;
-  /* 42px	*/
+
+  --taille-titre2: 2rem;
+  
+  --taille-titre: 3rem;
+
 }
 
 img {
@@ -91,7 +91,7 @@ a {
   border: 1px solid var(--bordeaux);
 
   background-color: var(--beige);
-  color: var(--anthracite);
+  color: var(--anthracit);
   font-size: var(--taille-button);
   font-weight: 600;
   text-align: center;
@@ -129,9 +129,6 @@ a {
   object-fit: contain;
 }
 
-.logo img {
-  max-width: 100px;
-}
 
 
 input:focus {
@@ -150,6 +147,16 @@ h3 {
   /* <weight>: Use a value from 400 to 900 */
   font-weight: 700;
   font-style: normal;
+
+}
+
+h1 {
+  text-shadow: 2px 2px 0 var(--jaune);
+  font-size: var(--taille-titre);
+}
+
+h2 {
+  font-size: var(--taille-titre2);
 }
 
 body {
@@ -227,10 +234,10 @@ body {
   border-color: var(--bordeaux);
 }
 
-.navigation_pied a:actuel {
-  background-color: var(--bordeaux);
-  color: var(--blanc);
-  border-color: var(--bordeaux);
+
+.navigation_pied a.actuel {
+  color: var(--bordeaux);
+  font-weight: 700;
 }
 
 .reseaux {
@@ -252,29 +259,392 @@ body {
   text-align: center;
 }
 
+/* ================================
+   Accueil page
+   ================================ */
+.banniere {
+  height: 520px;
+  background-image: url(../img/18horis.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.texte-banniere {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.texte-banniere h1 {
+  margin: 0;
+  font-size: 4.2rem;
+
+}
+
+.petit-text {
+  margin-bottom: 1rem;
+}
+
+.petit-text span {
+  font-weight: 700;
+  margin: 0 1rem;
+}
+
+.bouton {
+  font-weight: 700;
+  margin: 1rem;
+  padding: 0.5rem;
+  border: 1px solid var(--anthracit);
+  border-radius: 50%;
+  color: var(--bordeaux);
+  background-color: var(--beige);
+}
+
 /* Bloc de présentation et ses trois images */
 .presentation {
-    padding: 35px 7% 55px;
-    text-align: center;
+  padding: 35px 7% 55px;
+  text-align: center;
 }
+
 .texte-presentation {
-    max-width: 850px;
-    margin: 25px auto 40px;
+  max-width: 850px;
+  margin: 25px auto 40px;
 }
 
 /* Les trois photos */
 .photos-accueil {
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
 }
 
 .photos-accueil div {
-    width: 33%;
-    text-align: center;
+  width: 33%;
+  text-align: center;
 }
 
 .photos-accueil img {
+  width: 100%;
+  height: auto;
+}
+
+/* ================================
+   Galerie page
+   ================================ */
+.portofolio {
+  text-align: center;
+
+}
+
+.portofolio h2 {
+  margin-bottom: 18px;
+}
+
+.categorie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100px;
+  padding: 15px 6%;
+  justify-content: center;
+}
+
+.categorie ul {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto 30px;
+  padding: 0 5%;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.categorie li {
+  margin: 0;
+  padding: 0;
+}
+
+.categorie a {
+  display: block;
+  min-width: 65px;
+  padding: 5px 12px;
+  border: 1px solid var(--bordeaux);
+  background-color: var(--jaune);
+  color: var(--anthracit);
+  font-size: var(--taille-button);
+  font-weight: 600;
+  text-align: center;
+}
+
+.galerie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 4%;
+  padding: 0 10% 45px;
+}
+
+.galerie>div {
+
+  flex: 0 0 30.66%;
+  margin: 0;
+  text-align: center;
+}
+
+.galerie img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+.galerie p {
+  padding-top: 0.625rem;
+}
+
+/* ================================
+   Contact page
+   ===============================*/
+/* Titres de la page */
+.titres-contact {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.titres-contact h1 {
+  color: var(--bordeaux);
+  font-family: var(--police-titres);
+  font-size: 2.5rem;
+}
+
+.titres-contact h2 {
+  color: var(--bordeaux);
+  font-family: var(--police-titres);
+  font-size: 1.5rem;
+}
+
+/* Texte de présentation */
+.collaboration {
+  max-width: 900px;
+  margin: 0 auto 35px auto;
+  padding: 0 20px;
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* Formulaire et photo côte à côte */
+.contenu-contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  max-width: 1100px;
+  margin: 0 auto 50px auto;
+  padding: 20px;
+}
+
+/* Partie gauche : formulaire */
+.left {
+  flex: 1;
+}
+
+/* Formulaire */
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: var(--blanc-casse);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+/* Textes des champs */
+.formulaire label {
+  font-weight: bold;
+  color: var(--bordeaux);
+  margin-top: 8px;
+}
+
+/* Champs de saisie */
+.formulaire input,
+.formulaire select,
+.formulaire textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--bordeaux);
+  border-radius: 5px;
+  font-family: var(--police-texte);
+  font-size: 1rem;
+}
+
+
+/* Bouton envoyer */
+.formulaire .bouton {
+  background-color: var(--bordeaux);
+  color: var(--blanc);
+  border: none;
+  padding: 14px;
+  margin-top: 15px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Survol du bouton */
+.formulaire .bouton:hover {
+  background-color: var(--jaune);
+  color: var(--bordeaux);
+}
+
+/* Partie droite : photo */
+.right {
+  flex: 1;
+}
+
+.right img {
+  width: 100%;
+  max-height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ================================
+   Auteur page
+   ================================ */
+.auteur>h1 {
+  text-align: center;
+  color: var(--bordeaux);
+  font-family: var(--police-titres);
+  font-size: 2.5rem;
+  margin: 40px 20px;
+}
+
+/* Contenu de la page */
+.contenu-auteur {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  max-width: 1100px;
+  margin: 0 auto 60px auto;
+  padding: 20px;
+}
+
+/* Mise en page côte à côte */
+.auteur .gauche {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 20px;
+}
+
+.gauche,
+.droite {
+  width: 45%;
+}
+
+
+/* Photo de l'auteur */
+.gauche img {
+  width: 100%;
+  max-height: 550px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Texte de présentation */
+.droite {
+  line-height: 1.7;
+}
+
+.droite h2 {
+  color: var(--bordeaux);
+  font-family: var(--police-titres);
+  margin-top: 20px;
+}
+
+.droite p {
+  color: var(--anthracit);
+  margin-bottom: 25px;
+}
+
+/* Mise en page côte à côte */
+.auteur .gauche {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 20px;
+}
+
+
+
+
+
+@media screen and (max-width: 768px) {
+
+  /* En-tête */
+  .entete {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navigation_entete ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  /* Photos de la page accueil */
+  .photos-accueil {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .photos-accueil div {
     width: 100%;
+  }
+
+  /* Galerie */
+  .galerie {
+    flex-direction: column;
+    padding: 0 5% 30px;
+  }
+
+  .galerie>div {
+    width: 100%;
+  }
+
+  .galerie img {
     height: auto;
+  }
+
+  /* Pied de page */
+  .contenu_pied {
+    flex-direction: column;
+  }
+
+  .navigation_pied ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* Titres */
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
 }
