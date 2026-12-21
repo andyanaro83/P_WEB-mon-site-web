@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Formulaire de contact-Portfolio</title>
+  <meta name="robots" content="noindex, nofollow" >
+  <title>Formulaire de contact - Portfolio</title>
   <meta name="description" content="Contact pour collaboration">
   <meta name="author" content="Andreia Huluta">
   <link href="/media/img/favicon.ico" rel="icon" type="image/ico">
@@ -61,7 +62,8 @@
         <img src="/media/img/23.jpg" alt="Photo de Karolina">
       </div>
       <div class="left">
-        <form class="formulaire" action="ma page de traitement" method="post">
+        <!-- Le formulaire ne sera pas traité action a été enlevé-->
+        <form class="formulaire">
           <!-- Permet à l'utilisateur de renseigner le nom ou enterprise -->
           <label for="nom">Nom/ Enterprise*</label>
           <input type="text" id="nom" name="nom" required maxlength="50">
@@ -90,7 +92,6 @@
           <button class="bouton" type="submit">Envoyer</button>
         </form>
       </div>
-
     </div>
   </main>
 
